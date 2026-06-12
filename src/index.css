@@ -1,0 +1,6 @@
+/* Reset default Vite styles - TrackFlow uses inline styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: #050505;
+}
